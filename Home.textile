@@ -1,4 +1,4 @@
-### 1 spotkanie
+1 spotkanie
 Zdecydowaliśmy się na użycie githuba
 chcemy zrobić przy użyciu interfejsu graficznego
 Dyskutowaliśmy o przypisaniu konkretnych zadań wymienionych  do konkretnych osób.
