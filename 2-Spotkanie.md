@@ -1,1 +1,3 @@
-coś
+- Gra będzie jednak wykonana w terminalu
+- Statystyka i zapis odczyt będzie w jednym module
+- Tryb wyzwanie będzie polegał na tym że czas na odpowiedx będzie ograniczony
