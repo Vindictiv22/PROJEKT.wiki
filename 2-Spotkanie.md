@@ -5,4 +5,4 @@ Uzgodniono ogólną strukturę programu:
 - klasa zapis obsługuje zapisy stanu gry, statystyki oraz punkty
 - klasa baza_slow obsługuje przetwarzanie odpowiednich baz
 - klasa/funkcja/poprawne sprawdzanie akceptuje litery
-- do wyświetlania czasu w trybie wyzwanie oraz odświeżania ekranu będą wykorzystane dwa oddzielne zegary
+- do wyświetlania czasu w trybie wyzwanie oraz odświeżania ekranu bedzie wykorzystywany jakiś zegar
