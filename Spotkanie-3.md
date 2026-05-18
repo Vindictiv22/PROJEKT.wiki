@@ -1,1 +1,2 @@
 - Punkty które będą uzyskiwane podczas gry będą służyły do odblokowywania kolejnych poziomów trudności
+- Jednak nie będziemy dodawali funkcjonalności wykorzystujących jakiś dodatkowy zegar
