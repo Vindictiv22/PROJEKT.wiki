@@ -1,1 +1,1 @@
-11
+- Punkty które będą uzyskiwane podczas gry będą służyły do odblokowywania kolejnych poziomów trudności
