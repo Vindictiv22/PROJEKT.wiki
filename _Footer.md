@@ -1,1 +1,0 @@
-trzeba dodac funkcje wejscia w zasady
