@@ -1,1 +1,0 @@
-dodac opcje zobaczenia zasad
